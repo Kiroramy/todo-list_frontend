@@ -1,0 +1,137 @@
+/* -----------------------------------
+   1. GLOBAL & CONTAINER STYLES
+   ----------------------------------- */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* خلفية بتدرج لوني خفيف (Soft Gradient Background) */
+  background: linear-gradient(135deg, #e0f7fa 0%, #cfd8dc 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* -----------------------------------
+   2. LOGIN CARD STYLES (البطاقة الرئيسية)
+   ----------------------------------- */
+.loginCard {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1), 0 4px 10px rgba(0, 0, 0, 0.05); /* ظل أنيق وناعم */
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.loginCard:hover {
+  transform: translateY(-3px); /* تأثير رفع خفيف عند التحويم */
+}
+
+.loginCard h1 {
+  margin-bottom: 30px;
+  color: #1e3a8a; /* لون أزرق داكن وعصري */
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* -----------------------------------
+   3. FORM & INPUT STYLES
+   ----------------------------------- */
+.inputGroup {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.inputGroup label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+
+.inputGroup input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.inputGroup input:focus {
+  border-color: #3b82f6; /* إطار أزرق فاتح عند التركيز */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2); /* ظل التركيز */
+  outline: none;
+}
+
+/* -----------------------------------
+   4. BUTTON STYLES
+   ----------------------------------- */
+.loginButton {
+  width: 100%;
+  padding: 12px;
+  /* تدرج لوني للحصول على عمق ثلاثي الأبعاد */
+  background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+}
+
+.loginButton:hover:not(:disabled) {
+  background: linear-gradient(90deg, #2563eb 0%, #1e40af 100%);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
+}
+
+.loginButton:disabled {
+  background: #a8b8d0;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* -----------------------------------
+   5. ERROR & SIGNUP STYLES
+   ----------------------------------- */
+.error {
+  color: #dc2626; /* أحمر داكن */
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.signupText {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.signupText a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.signupText a:hover {
+    color: #1e40af;
+}

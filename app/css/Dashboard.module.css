@@ -1,0 +1,200 @@
+/* -----------------------------------
+   1. DASHBOARD CARD STYLES
+   ----------------------------------- */
+.dashboardCard {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), 0 4px 10px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 600px;
+    /* جعل البطاقة أوسع قليلاً لاستيعاب المهام */
+}
+
+/* -----------------------------------
+   2. HEADER & LOGOUT
+   ----------------------------------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    color: #1e3a8a;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logoutButton {
+    padding: 8px 15px;
+    background-color: #ef4444;
+    /* لون أحمر عصري */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.logoutButton:hover {
+    background-color: #dc2626;
+}
+
+/* -----------------------------------
+   3. ADD NEW TASK FORM
+   ----------------------------------- */
+.newTaskForm {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.newTaskInput {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.newTaskInput:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+    outline: none;
+}
+
+.addButton {
+    padding: 12px 20px;
+    background-color: #10b981;
+    /* لون أخضر جميل */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.addButton:hover {
+    background-color: #059669;
+}
+
+/* -----------------------------------
+   4. TODO LIST STYLES
+   ----------------------------------- */
+.todoList {
+    border-top: 1px solid #f3f4f6;
+    padding-top: 10px;
+}
+
+.todoItem {
+    display: flex;
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px solid #f3f4f6;
+    transition: background-color 0.2s;
+}
+
+.todoItem:hover {
+    background-color: #fafafa;
+}
+
+.checkbox {
+    /* لتخصيص شكل مربع الاختيار */
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.todoText {
+    flex-grow: 1;
+    font-size: 16px;
+    color: #333;
+    transition: color 0.3s;
+}
+
+/* حالة الإكمال (Completed State) */
+.todoItem[data-completed="true"] .todoText {
+    text-decoration: line-through;
+    /* خط في المنتصف */
+    color: #9ca3af;
+    /* لون رمادي باهت */
+}
+
+.deleteButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 10px;
+    opacity: 0.5;
+    transition: opacity 0.3s;
+}
+
+.deleteButton:hover {
+    opacity: 1;
+}
+
+.emptyMessage {
+    text-align: center;
+    padding: 40px;
+    color: #6b7280;
+    font-style: italic;
+}
+.newTaskForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    /* قسمين للحقول وزر الإضافة */
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+/* -----------------------------------
+   5. TODO ITEM CONTENT STYLES
+   ----------------------------------- */
+
+/* حاوية المحتوى لجعل العنوان والوصف عموديين */
+.todoContent {
+    flex-grow: 1;
+    margin-right: 15px;
+    /* مسافة قبل زر الحذف */
+}
+
+.todoTitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+    /* لون داكن للعناوين */
+    margin: 0 0 3px 0;
+}
+
+.todoText {
+    /* ستايل المهمة/الوصف */
+    display: block;
+    font-size: 14px;
+    color: #6b7280;
+    /* لون رمادي للوصف */
+    transition: color 0.3s;
+}
+
+/* تحديث ستايل حالة الإكمال (Completed State) */
+.todoItem[data-completed="true"] .todoTitle {
+    color: #9ca3af;
+    text-decoration: line-through;
+    /* وضع خط على العنوان أيضاً */
+}
+
+.todoItem[data-completed="true"] .todoText {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+/* يمكنك إزالة .todoText القديمة من القسم 4 إذا كانت موجودة */
+/* في التحديث السابق، استخدمنا .todoText كـ flex-grow: 1، الآن أصبح لدينا .todoContent */
